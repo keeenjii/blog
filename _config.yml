@@ -1,0 +1,21 @@
+title: under the hood
+description: Notes on software, systems, and how things work.
+lang: en
+url: https://keeenjii.github.io
+baseurl: /blog
+
+theme: minima
+header_pages:
+  - about.md
+plugins:
+  - jekyll-feed
+
+permalink: /:year/:month/:day/:title.html
+future: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - vendor/
